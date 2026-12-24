@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="32" viewBox="0 0 156 32">
+  <title>Mean Teacher</title>
+  <rect x=".5" y=".5" width="155" height="31" rx="8" fill="#dff7f2" stroke="#11675e" stroke-opacity=".17"/>
+  <g transform="translate(10 6) scale(.9)"><path d="M.5 8 11 2.5 21.5 8 11 13.5Z M4 11.5V16Q11 21.5 18 16V11.5L11 15Z" fill="#138678"/><path stroke="#138678" stroke-width="1.6" d="M20.5 8V16"/></g>
+  <text x="91.5" y="21.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="bold" fill="#11675e">Mean Teacher</text>
+</svg>

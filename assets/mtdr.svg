@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="254" viewBox="0 0 1200 254" role="img" aria-labelledby="title desc">
+  <title id="title">MTDR · Mean Teacher-guided Difference Refinement for Unsupervised Multimodal Change Detection</title>
+  <desc id="desc">Two river courses overlap on a topographic map. Amber marks the difference between them.</desc>
+  <defs>
+    <linearGradient id="land" x2="1" y2=".25">
+      <stop stop-color="#09192d"/><stop offset=".57" stop-color="#0d2c41"/><stop offset="1" stop-color="#124c55"/>
+    </linearGradient>
+    <linearGradient id="water" x2=".4" y2="1">
+      <stop stop-color="#96f1db"/><stop offset="1" stop-color="#35bcca"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="white" stop-opacity="0"/><stop offset=".55" stop-color="white" stop-opacity=".28"/><stop offset="1" stop-color="white"/>
+    </linearGradient>
+    <mask id="fade"><rect x="490" y="0" width="345" height="254" fill="url(#edge)"/><rect x="834" y="0" width="366" height="254" fill="white"/></mask>
+    <pattern id="grid" patternUnits="userSpaceOnUse" width="55" height="55" x="2" y="17">
+      <path d="M0 55V0H55" stroke="#9ae7dc" stroke-width="1.2" fill="none" opacity=".2"/>
+    </pattern>
+    <path id="contour" d="M500 -140 C659 -128 577 -53 713 -38 S721 43 783 67 S916 61 925 110 C935 156 832 147 820 189 S845 252 781 294 S702 346 733 410"/>
+    <path id="ridge" d="M1012 -120 C1011 -39 912 -30 927 11 S1115 21 1100 102 S1029 199 1126 257 S1195 300 1217 351"/>
+    <g id="lines" stroke="#67dacc" fill="none">
+      <use xlink:href="#contour" stroke-width="1.4"/><use xlink:href="#contour" x="-13"/><use xlink:href="#contour" x="-26"/><use xlink:href="#contour" x="-39"/>
+    </g>
+    <g id="elevation" stroke="#73dece" fill="none">
+      <use xlink:href="#ridge" stroke-width="1.5"/><use xlink:href="#ridge" x="13"/><use xlink:href="#ridge" x="26"/><use xlink:href="#ridge" x="39"/>
+    </g>
+    <path id="cross" d="M-7 0H7M0-7V7" stroke="#cafcf2" stroke-width="1.5"/>
+    <clipPath id="frame"><rect width="1200" height="254" rx="17"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="254" fill="url(#land)"/>
+    <g mask="url(#fade)">
+      <rect width="1200" height="254" fill="url(#grid)"/>
+      <g opacity=".26">
+        <use xlink:href="#lines"/><use xlink:href="#lines" x="-52" y="6"/><use xlink:href="#lines" x="-104" y="13"/><use xlink:href="#lines" x="-156" y="18"/><use xlink:href="#lines" x="-208" y="24"/><use xlink:href="#lines" x="-260" y="30"/><use xlink:href="#lines" x="-312" y="38"/>
+        <use xlink:href="#elevation"/><use xlink:href="#elevation" x="52" y="-4"/><use xlink:href="#elevation" x="104" y="-8"/><use xlink:href="#elevation" x="156" y="-12"/><use xlink:href="#elevation" x="208" y="-16"/><use xlink:href="#elevation" x="260" y="-20"/>
+      </g>
+    </g>
+    <path d="M880 -25 C796 80 1040 45 1042 104 S819 145 875 236 Q901 262 915 286 L953 280 C910 238 853 208 928 186 S1070 161 1060 99 S849 54 913 -25Z" fill="#ffc86b"/>
+    <path d="M916 -24 C811 60 1099 39 1025 131 C976 186 828 133 874 224 Q897 254 940 283 L896 280 C812 222 834 161 910 150 S1031 130 1009 97 C987 63 778 78 886 -24Z" fill="url(#water)"/>
+    <path d="M1169 -22 C1136 62 1048 30 1024 100 C1059 42 1144 61 1180 -22ZM824 124 Q893 127 924 159 Q907 130 824 124Z" fill="#69dfd6"/>
+    <g opacity=".8"><use xlink:href="#cross" x="717" y="72"/><use xlink:href="#cross" x="717" y="182"/><use xlink:href="#cross" x="1157" y="182"/></g>
+    <path d="M969 57V44H982M1069 44H1082V57M1082 149V162H1069M982 162H969V149" fill="none" stroke="#f3ffff" stroke-width="2.4"/>
+    <g transform="translate(56 34)">
+      <path fill="#2e92ad" d="M0 64 52 35 104 64 52 93Z"/>
+      <path fill="#0d2439" d="M0 54 52 25 104 54 52 83Z"/>
+      <path fill="#ffc86b" d="M0 48 52 19 104 48 52 77Z"/>
+      <path fill="#0d2439" d="M0 38 52 9 104 38 52 67Z"/>
+      <path fill="#77e3cf" d="M0 30 52 1 104 30 52 59Z"/>
+      <path fill="#0d2439" d="M70 9C26 21 82 34 29 47L37 51C87 34 39 22 78 13Z"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="187" y="115" font-size="98" font-weight="bold" letter-spacing="3" fill="#f8fcff">MTDR</text>
+      <text x="57" y="174" font-size="29" font-weight="bold" fill="#f8fcff">Mean Teacher-guided Difference Refinement</text>
+      <text x="57" y="211" font-size="29" fill="#b8e5e6">for Unsupervised Multimodal Change Detection</text>
+    </g>
+  </g>
+</svg>
