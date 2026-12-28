@@ -105,15 +105,25 @@ If you find our work useful for your research, please consider citing our paper:
 ## Comparison Methods
 The publicly available code repositories for the methods compared in our experiments are listed below:
 ACE-Net: [Heterogeneous_CD](https://github.com/llu025/Heterogeneous_CD)
+
 AEKAN: [AEKAN-for-MCD](https://github.com/TongfeiLiu/AEKAN-for-MCD)
+
 CDRL: [CDRL](https://github.com/OMEGARS/CDRL)
+
 CFRL: [CFRL-for-MCD](https://github.com/TongfeiLiu/CFRL-for-MCD)
+
 CGSL: [CGRL-for-MCD](https://github.com/TongfeiLiu/CGSL-for-MCD)
+
 GiToF: [GiToF](https://github.com/yulisun/GiToF)
+
 PRBCD-Net: [PRBCD-Net](https://github.com/lh-rs/PRBCD-Net)
+
 SDC-GAE: [SDCGAE](https://github.com/rshante0426/SDCGAE)
+
 SRF: [SRF](https://github.com/yulisun/SRF)
+
 We thank the authors for making their code publicly available.
+
 ## Contact Us
 
 For questions or suggestions, please contact **Detong Wang** at [w2120463905@163.com](mailto\:w2120463905@163.com).
